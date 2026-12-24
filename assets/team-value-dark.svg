@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 600" role="img" aria-labelledby="t"><title id="t">What I can do for your team, and how I use AI-augmented development</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes c{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.c{animation:c 8s infinite}.c0{animation-delay:0s}.c1{animation-delay:2s}.c2{animation-delay:4s}.c3{animation-delay:6s}@keyframes t{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.t{animation:t 6s infinite}.t0{animation-delay:0.0s}.t1{animation-delay:1.5s}.t2{animation-delay:3.0s}.t3{animation-delay:4.5s}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<rect class="c c0" x="2" y="2" width="416" height="174" rx="14" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(24 22) scale(1.15)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2L29 9L15 16L1 9ZM1 15.500L15 22.500L29 15.500M1 22L15 29L29 22"/></g>
+<text x="74" y="48" class="s " font-size="20" font-weight="700" fill="#F0F6FC" text-anchor="start">Build complete features</text>
+<text x="24" y="86" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">The screen, the API, the database and the cloud</text>
+<text x="24" y="109" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">setup, from first design to live release.</text>
+<path d="M24 128H396" stroke="#3D444D"/>
+<g transform="translate(24 142) scale(0.62)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="52" y="157" class="s " font-size="15.5" font-weight="400" fill="#2DD4BF" text-anchor="start"><tspan font-weight="700">AI speeds up</tspan> repetitive code and first drafts</text>
+<rect class="c c1" x="432" y="2" width="416" height="174" rx="14" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(454 22) scale(1.15)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 16H8L12 5L18 26L22 16H29"/></g>
+<text x="504" y="48" class="s " font-size="20" font-weight="700" fill="#F0F6FC" text-anchor="start">Solve problems in live systems</text>
+<text x="454" y="86" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">I find the real cause, fix it and write it down,</text>
+<text x="454" y="109" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">so it is easier to handle next time.</text>
+<path d="M454 128H826" stroke="#3D444D"/>
+<g transform="translate(454 142) scale(0.62)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="482" y="157" class="s " font-size="15.5" font-weight="400" fill="#2DD4BF" text-anchor="start"><tspan font-weight="700">AI speeds up</tspan> narrowing down likely causes</text>
+<rect class="c c2" x="2" y="190" width="416" height="174" rx="14" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(24 210) scale(1.15)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4.500"/><circle cx="24" cy="6" r="4.500"/><circle cx="24" cy="24" r="4.500"/><path d="M10 13L20 8M10 17L20 22"/></g>
+<text x="74" y="236" class="s " font-size="20" font-weight="700" fill="#F0F6FC" text-anchor="start">Connect your product to others</text>
+<text x="24" y="274" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">Payments, email, SMS and partner systems, with</text>
+<text x="24" y="297" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">automatic retries when something fails.</text>
+<path d="M24 316H396" stroke="#3D444D"/>
+<g transform="translate(24 330) scale(0.62)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="52" y="345" class="s " font-size="15.5" font-weight="400" fill="#2DD4BF" text-anchor="start"><tspan font-weight="700">AI speeds up</tspan> unfamiliar documentation</text>
+<rect class="c c3" x="432" y="190" width="416" height="174" rx="14" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(454 210) scale(1.15)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="504" y="236" class="s " font-size="20" font-weight="700" fill="#F0F6FC" text-anchor="start">Put AI to practical use</text>
+<text x="454" y="274" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">AI features that do a real job, like reviewing</text>
+<text x="454" y="297" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="start">code, and keep working if a provider fails.</text>
+<path d="M454 316H826" stroke="#3D444D"/>
+<g transform="translate(454 330) scale(0.62)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="482" y="345" class="s " font-size="15.5" font-weight="400" fill="#2DD4BF" text-anchor="start"><tspan font-weight="700">Built with</tspan> Gemini, OpenRouter and Groq APIs</text>
+<rect class="" x="2" y="386" width="846" height="212" rx="14" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<text x="425" y="424" class="s " font-size="22" font-weight="700" fill="#F0F6FC" text-anchor="middle">AI-Augmented Development</text>
+<text x="425" y="449" class="s " font-size="16.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">AI takes on the routine work. The engineering stays mine.</text>
+<rect class="t t0" x="22" y="468" width="188" height="84" rx="12" fill="#0D1117" stroke="#3D444D" stroke-width="1.500"/>
+<text x="116" y="495" class="s " font-size="18" font-weight="700" fill="#58A6FF" text-anchor="middle">AI speeds up</text>
+<text x="116" y="517" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">research and</text>
+<text x="116" y="537" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">repetitive code</text>
+<path d="M213 510H224M220 506L224.5 510L220 514" fill="none" stroke="#9DA7B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="t t1" x="228" y="468" width="188" height="84" rx="12" fill="#0D1117" stroke="#3D444D" stroke-width="1.500"/>
+<text x="322" y="495" class="s " font-size="18" font-weight="700" fill="#2DD4BF" text-anchor="middle">I decide</text>
+<text x="322" y="517" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">architecture, logic</text>
+<text x="322" y="537" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">and trade-offs</text>
+<path d="M419 510H430M426 506L430.5 510L426 514" fill="none" stroke="#9DA7B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="t t2" x="434" y="468" width="188" height="84" rx="12" fill="#0D1117" stroke="#3D444D" stroke-width="1.500"/>
+<text x="528" y="495" class="s " font-size="18" font-weight="700" fill="#2DD4BF" text-anchor="middle">I check</text>
+<text x="528" y="517" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">review, testing</text>
+<text x="528" y="537" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">and security</text>
+<path d="M625 510H636M632 506L636.5 510L632 514" fill="none" stroke="#9DA7B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="t t3" x="640" y="468" width="188" height="84" rx="12" fill="#0D1117" stroke="#3D444D" stroke-width="1.500"/>
+<text x="734" y="495" class="s " font-size="18" font-weight="700" fill="#3FB950" text-anchor="middle">You get</text>
+<text x="734" y="517" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">dependable software,</text>
+<text x="734" y="537" class="s " font-size="15" font-weight="400" fill="#9DA7B3" text-anchor="middle">delivered sooner</text>
+<text x="425" y="580" class="s " font-size="16" font-weight="400" fill="#9DA7B3" text-anchor="middle">Working with <tspan font-weight="700" fill="#F0F6FC">Cursor</tspan>, <tspan font-weight="700" fill="#F0F6FC">Claude Code</tspan> and <tspan font-weight="700" fill="#F0F6FC">Kiro</tspan></text>
+</svg>

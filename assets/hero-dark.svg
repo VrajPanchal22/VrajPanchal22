@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 488" role="img" aria-labelledby="t"><title id="t">Vraj Panchal, Full Stack Engineer. I build web apps, APIs, cloud systems and AI tools.</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.k{animation:k 7.2s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}.k5{animation-delay:6.0s}@keyframes r{0%,22%{opacity:1}25%,97%{opacity:0}100%{opacity:1}}.r{animation:r 12s infinite both}.r1,.r2,.r3{opacity:0}.r1{animation-delay:-9s}.r2{animation-delay:-6s}.r3{animation-delay:-3s}@keyframes g{0%,100%{opacity:.5}12%,30%{opacity:1}50%{opacity:.5}}.g{animation:g 6s infinite}.g0{animation-delay:-6.0s}.g1{animation-delay:-4.8s}.g2{animation-delay:-3.6s}.g3{animation-delay:-2.4s}@keyframes d{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}.d{animation:d 1.6s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<text x="4" y="40" class="s " font-size="20" font-weight="400" fill="#9DA7B3" text-anchor="start">Hi, I&#8217;m</text>
+<text x="0" y="102" class="s " font-size="62" font-weight="800" fill="#F0F6FC" text-anchor="start">Vraj Panchal</text>
+<text x="4" y="146" class="s " font-size="31" font-weight="700" fill="#2DD4BF" text-anchor="start">Full Stack Engineer</text>
+<text x="4" y="194" class="s " font-size="23" font-weight="600" fill="#F0F6FC" text-anchor="start">I build</text>
+<text x="82" y="194" class="s r r0" font-size="23" font-weight="600" fill="#F0F6FC" text-anchor="start">web apps people enjoy using</text>
+<text x="82" y="194" class="s r r1" font-size="23" font-weight="600" fill="#F0F6FC" text-anchor="start">APIs that stay reliable</text>
+<text x="82" y="194" class="s r r2" font-size="23" font-weight="600" fill="#F0F6FC" text-anchor="start">cloud systems ready to grow</text>
+<text x="82" y="194" class="s r r3" font-size="23" font-weight="600" fill="#F0F6FC" text-anchor="start">AI tools that save time</text>
+<path class="u" d="M83 206H384" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round"/>
+<text x="4" y="244" class="s " font-size="18" font-weight="400" fill="#9DA7B3" text-anchor="start">4 years of taking ideas from</text>
+<text x="4" y="268" class="s " font-size="18" font-weight="400" fill="#9DA7B3" text-anchor="start">first design to live product.</text>
+<rect class="" x="462" y="14" width="248" height="182" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<circle cx="480" cy="32" r="4.500" fill="#F85149"/>
+<circle cx="495" cy="32" r="4.500" fill="#E3B341"/>
+<circle cx="510" cy="32" r="4.500" fill="#3FB950"/>
+<path d="M462 48H710" stroke="#3D444D" stroke-width="1.500"/>
+<rect class="g g0" x="480" y="62" width="38" height="8" rx="4" fill="#2DD4BF"/>
+<rect class="g g0" x="526" y="62" width="60" height="8" rx="4" fill="#F0F6FC"/>
+<rect class="g g1" x="494" y="82" width="46" height="8" rx="4" fill="#58A6FF"/>
+<rect class="g g1" x="548" y="82" width="72" height="8" rx="4" fill="#9DA7B3"/>
+<rect class="g g1" x="494" y="102" width="30" height="8" rx="4" fill="#E3B341"/>
+<rect class="g g1" x="532" y="102" width="56" height="8" rx="4" fill="#9DA7B3"/>
+<rect class="g g1" x="596" y="102" width="26" height="8" rx="4" fill="#58A6FF"/>
+<rect class="g g2" x="508" y="122" width="54" height="8" rx="4" fill="#2DD4BF"/>
+<rect class="g g2" x="570" y="122" width="34" height="8" rx="4" fill="#9DA7B3"/>
+<rect class="g g2" x="494" y="142" width="40" height="8" rx="4" fill="#58A6FF"/>
+<rect class="g g2" x="542" y="142" width="30" height="8" rx="4" fill="#F0F6FC"/>
+<rect class="g g3" x="480" y="162" width="26" height="8" rx="4" fill="#2DD4BF"/>
+<rect class="" x="590" y="92" width="256" height="186" rx="12" fill="#0D1117" stroke="#3D444D" stroke-width="1.5"/>
+<circle cx="608" cy="110" r="4.500" fill="#3D444D"/>
+<circle cx="623" cy="110" r="4.500" fill="#3D444D"/>
+<circle cx="638" cy="110" r="4.500" fill="#3D444D"/>
+<rect x="660" y="103" width="170" height="14" rx="7" fill="#151B23" stroke="#3D444D"/><path d="M590 126H846" stroke="#3D444D" stroke-width="1.500"/>
+<g class="g g0"><rect x="608" y="140" width="96" height="11" rx="5" fill="#F0F6FC"/><rect x="608" y="159" width="74" height="7" rx="3.500" fill="#9DA7B3"/></g><rect class="g g1" x="608" y="176" width="64" height="21" rx="10.500" fill="#2DD4BF"/>
+<g class="g g2"><rect x="728" y="138" width="102" height="60" rx="8" fill="#151B23" stroke="#3D444D"/><path d="M738 186L758 168L776 177L798 152L820 160" fill="none" stroke="#58A6FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="g g3"><rect x="608" y="212" width="70" height="50" rx="8" fill="#151B23" stroke="#3D444D"/><circle cx="622" cy="227" r="6" fill="#2DD4BF"/><rect x="616" y="243" width="46" height="7" rx="3.500" fill="#9DA7B3"/></g>
+<g class="g g3"><rect x="684" y="212" width="70" height="50" rx="8" fill="#151B23" stroke="#3D444D"/><circle cx="698" cy="227" r="6" fill="#58A6FF"/><rect x="692" y="243" width="46" height="7" rx="3.500" fill="#9DA7B3"/></g>
+<g class="g g3"><rect x="760" y="212" width="70" height="50" rx="8" fill="#151B23" stroke="#3D444D"/><circle cx="774" cy="227" r="6" fill="#E3B341"/><rect x="768" y="243" width="46" height="7" rx="3.500" fill="#9DA7B3"/></g>
+<rect class="k k0" x="2" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(53.0 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="28" height="23" rx="4"/><path d="M1 10H29M7 16H16M7 21H12"/></g>
+<text x="68" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">Web apps</text>
+<text x="68" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">React, Next.js</text>
+<rect class="k k1" x="144.8" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(195.8 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6L1 15L9 24M21 6L29 15L21 24M17.500 3L12.500 27"/></g>
+<text x="210.8" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">APIs</text>
+<text x="210.8" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">NestJS, .NET</text>
+<rect class="k k2" x="287.6" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(338.6 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15" cy="6" rx="11" ry="4"/><path d="M4 6V24C4 29.300 26 29.300 26 24V6M4 15C4 20.300 26 20.300 26 15"/></g>
+<text x="353.6" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">Databases</text>
+<text x="353.6" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">PostgreSQL</text>
+<rect class="k k3" x="430.4" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(481.40000000000003 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24H23A6 6 0 0 0 24 12A9 9 0 0 0 7 11A6.500 6.500 0 0 0 8 24Z"/></g>
+<text x="496.4" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">Cloud</text>
+<text x="496.4" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">AWS, Docker</text>
+<rect class="k k4" x="573.2" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(624.2 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4.500"/><circle cx="24" cy="6" r="4.500"/><circle cx="24" cy="24" r="4.500"/><path d="M10 13L20 8M10 17L20 22"/></g>
+<text x="639.2" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">Integrations</text>
+<text x="639.2" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">Payments, SMS</text>
+<rect class="k k5" x="716" y="304" width="132" height="104" rx="12" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<g transform="translate(767.0 316) scale(1)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
+<text x="782" y="370" class="s " font-size="17" font-weight="700" fill="#F0F6FC" text-anchor="middle">AI tools</text>
+<text x="782" y="393" class="s " font-size="14.5" font-weight="400" fill="#9DA7B3" text-anchor="middle">Python, LLMs</text>
+<text x="425" y="444" class="s " font-size="17" font-weight="600" fill="#2DD4BF" text-anchor="middle">See what I can do for your team</text>
+<path class="d" d="M415 456L425 466L435 456" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

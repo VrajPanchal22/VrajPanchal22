@@ -1,37 +1,24 @@
-<img src="./assets/hero.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products: fast web apps, reliable APIs and cloud systems that are ready to grow. Design, build, launch, improve. 4 years of experience across web apps, APIs, databases, cloud, integrations and AI tools." />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I build web apps people enjoy using, APIs that stay reliable, cloud systems ready to grow and AI tools that save time. 4 years of taking ideas from first design to live product.">
+  </picture>
+</p>
 
 I'm a full stack engineer with **4 years of experience** across the whole product: **web apps** in React, Next.js and Angular, **APIs and services** in NestJS and .NET, and the **databases and AWS cloud services** they run on. I currently build fintech products at **Thrivos**.
 
-I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it. I pair solid engineering fundamentals with AI-assisted workflows, which helps me learn faster and deliver sooner.
+I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
 ## What I can do for your team
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-features.svg" width="48" height="48" alt="" />
-      <h3>Build complete features</h3>
-      <p>I take a feature from the first design to a live release: the screen, the API, the database and the cloud setup. Your team doesn't need to hand it from person to person.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-production.svg" width="48" height="48" alt="" />
-      <h3>Solve problems in live systems</h3>
-      <p>I trace issues in production, fix the cause and write down the design, so the same problem is easier to handle next time.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-connect.svg" width="48" height="48" alt="" />
-      <h3>Connect your product to other services</h3>
-      <p>Payments, email, SMS and partner systems, built with automatic retries and clear error handling for the days when something goes wrong.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/icon-ai.svg" width="48" height="48" alt="" />
-      <h3>Put AI to practical use</h3>
-      <p>I build AI features that do a real job, like reviewing code, and that keep working when one AI provider goes down.</p>
-    </td>
-  </tr>
-</table>
+I combine strong engineering fundamentals with **AI-augmented development**, so I learn faster, deliver sooner and still answer for the quality of every release.
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/team-value-dark.svg">
+    <img src="./assets/team-value-light.svg" width="100%" alt="Build complete features, from first design to live release. Solve problems in live systems. Connect your product to payments, email, SMS and partner systems. Put AI to practical use with Gemini, OpenRouter and Groq APIs. AI-Augmented Development: AI speeds up research and repetitive code, I decide the architecture, logic and trade-offs, I check through review, testing and security, and you get dependable software, delivered sooner. Working with Cursor, Claude Code and Kiro.">
+  </picture>
+</p>
 
 ## What I've delivered
 
@@ -46,26 +33,12 @@ I like owning a problem from start to finish: designing the solution, building i
 
 | Area | Tools |
 | :-- | :-- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,cs,py" height="44" alt="TypeScript, JavaScript, C#, Python" /> |
-| **Web&nbsp;apps** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,redux,tailwind" height="44" alt="React, Next.js, Angular, Redux, Tailwind CSS" /> |
-| **APIs&nbsp;and&nbsp;services** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,dotnet,fastapi" height="44" alt="NestJS, Node.js, Express, .NET, FastAPI" /><br>Microservices, REST APIs, event-driven systems |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch" height="44" alt="PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" /><br>Also SQL Server, TypeORM and Entity Framework Core |
-| **Cloud&nbsp;and&nbsp;delivery** | <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git" height="44" alt="AWS, Docker, GitHub Actions, Git" /><br>AWS Lambda, S3, SES, SNS, Cognito, Secrets Manager and CloudWatch |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=cs" width="42" height="42" alt="C#" title="C#" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py" width="42" height="42" alt="Python" title="Python" /> |
+| **Web&nbsp;apps** | <img src="https://skillicons.dev/icons?i=react" width="42" height="42" alt="React" title="React" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nextjs" width="42" height="42" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=angular" width="42" height="42" alt="Angular" title="Angular" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redux" width="42" height="42" alt="Redux" title="Redux" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" /> |
+| **APIs&nbsp;and&nbsp;services** | <img src="https://skillicons.dev/icons?i=nestjs" width="42" height="42" alt="NestJS" title="NestJS" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="42" height="42" alt="Express" title="Express" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=dotnet" width="42" height="42" alt=".NET" title=".NET" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi" width="42" height="42" alt="FastAPI" title="FastAPI" /><br>Microservices, REST APIs, event-driven systems |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" width="42" height="42" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" width="42" height="42" alt="Redis" title="Redis" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=elasticsearch" width="42" height="42" alt="Elasticsearch" title="Elasticsearch" /><br>Also SQL Server, TypeORM and Entity Framework Core |
+| **Cloud&nbsp;and&nbsp;delivery** | <img src="https://skillicons.dev/icons?i=aws" width="42" height="42" alt="AWS" title="AWS" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" width="42" height="42" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" width="42" height="42" alt="Git" title="Git" /><br>AWS Lambda, S3, SES, SNS, Cognito, Secrets Manager and CloudWatch |
 | **Integrations** | Plaid, Twilio, CyberSource and Repay |
-
-## AI-Augmented Development
-
-I use AI to move faster on work I understand. It takes on repetitive tasks and speeds up research, while I make the engineering decisions and answer for the result.
-
-| Stage | Where AI speeds me up | What I own |
-| :-- | :-- | :-- |
-| **Plan** | Exploring options and getting through unfamiliar documentation | Requirements, architecture and trade-offs |
-| **Build** | Repetitive code, refactoring and first drafts | The logic, and every line I choose to keep |
-| **Debug** | Narrowing down likely causes | Confirming the real cause and the right fix |
-| **Release** | Drafting tests and documentation | Review, testing, security and performance |
-
-- **In my development workflow:** Cursor, Claude Code and Kiro
-- **Inside the products I build:** Gemini, OpenRouter and Groq APIs
 
 ## Featured project: [AI Code Review Assistant](https://github.com/VrajPanchal22/ai-code-review-assistant)
 
@@ -73,7 +46,12 @@ Waiting for a code review slows teams down. This GitHub App reviews new code wit
 
 It uses existing AI models through their APIs. My work is the engineering that makes them dependable: writing the prompts, turning replies into structured comments, removing duplicates and switching providers when one fails.
 
-<img src="./assets/review-flow.svg" width="100%" alt="Animated steps: new code is verified, queued, reviewed by AI for quality and tests, and feedback is posted on GitHub. If a review fails, it tries again. If Gemini fails, OpenRouter takes over, then Groq." />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/review-flow-dark.svg">
+    <img src="./assets/review-flow-light.svg" width="100%" alt="Animated steps: new code is verified, queued, reviewed by AI for quality and tests, and feedback is posted on GitHub. If a review fails, it tries again. If Gemini fails, OpenRouter takes over, then Groq.">
+  </picture>
+</p>
 
 **Built with** Next.js, NestJS, TypeScript, Python, FastAPI, PostgreSQL, Redis and Docker
 
