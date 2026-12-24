@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 316" role="img" aria-labelledby="t d">
+<title id="t">Vraj Panchal, Full Stack Engineer at Thrivos</title>
+<desc id="d">Name, role and key figures beside a working queue. Leads from five providers pass through a gateway into a queue, workers process them in parallel, and duplicates are skipped.</desc>
+<style>.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes c{0%,55%{opacity:1}56%,100%{opacity:0}}.cur{animation:c 1.2s infinite}@keyframes q{0%,100%{fill:#17403C}50%{fill:#23766D}}.q{animation:q 1.8s infinite}.q1{animation-delay:.3s}.q2{animation-delay:.6s}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1517"/><stop offset="1" stop-color="#102825"/></linearGradient></defs>
+<rect x="1" y="1" width="848" height="314" rx="14" fill="url(#bg)" stroke="#2A4745"/>
+<text x="40" y="60" class="m" font-size="17" fill="#9FB5B2"><tspan fill="#2DD4BF" font-weight="700">LISTEN</tspan> leads;</text><rect class="cur" x="177" y="45" width="9" height="19" fill="#2DD4BF"/>
+<text x="38" y="112" class="s" font-size="45" font-weight="700" fill="#F1F7F6">Vraj Panchal</text>
+<text x="40" y="148" class="s" font-size="23" font-weight="600" fill="#2DD4BF">Full Stack Engineer at Thrivos</text>
+<text x="40" y="180" class="s" font-size="17.5" fill="#9FB5B2">Event-driven services that keep up with the load</text>
+<path d="M40 206H415" stroke="#2A4745"/>
+<text x="40" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">~200K</text><text x="40" y="276" class="s" font-size="16" fill="#9FB5B2">leads a day</text>
+<text x="182" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">10 s</text><text x="182" y="276" class="s" font-size="16" fill="#9FB5B2">SLA</text>
+<text x="290" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">9+</text><text x="290" y="276" class="s" font-size="16" fill="#9FB5B2">microservices</text>
+<path d="M492 60C547 60 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M492 107C547 107 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M492 154C547 154 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M492 201C547 201 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M492 248C547 248 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M738 154C768 154 760 84 796 84" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M738 154C768 154 760 154 796 154" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M738 154C768 154 760 224 796 224" fill="none" stroke="#2A4745" stroke-width="2"/>
+<path d="M598 154H738" stroke="#2A4745" stroke-width="2"/>
+<path d="M696 170V236" stroke="#FB7185" stroke-width="2" stroke-dasharray="3 5" opacity=".7"/>
+<rect class="q q0" x="660" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
+<rect class="q q1" x="684" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
+<rect class="q q2" x="708" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
+<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-0s" repeatCount="indefinite" path="M492 60C547 60 533 154 598 154L738 154C768 154 760 84 796 84"/></circle>
+<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-0.9s" repeatCount="indefinite" path="M492 201C547 201 533 154 598 154L738 154C768 154 760 154 796 154"/></circle>
+<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-1.8s" repeatCount="indefinite" path="M492 107C547 107 533 154 598 154L738 154C768 154 760 224 796 224"/></circle>
+<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-2.7s" repeatCount="indefinite" path="M492 248C547 248 533 154 598 154L738 154C768 154 760 84 796 84"/></circle>
+<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-3.6s" repeatCount="indefinite" path="M492 154C547 154 533 154 598 154L738 154C768 154 760 154 796 154"/></circle>
+<circle class="dot" r="5" fill="#FB7185"><animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite" path="M492 248C547 248 533 154 598 154H696V236"/><animate attributeName="opacity" dur="4.5s" begin="-2.2s" repeatCount="indefinite" values="1;1;0" keyTimes="0;.88;1"/></circle>
+<circle cx="492" cy="60" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="60" r="3.5" fill="#9FB5B2"/>
+<circle cx="492" cy="107" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="107" r="3.5" fill="#9FB5B2"/>
+<circle cx="492" cy="154" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="154" r="3.5" fill="#9FB5B2"/>
+<circle cx="492" cy="201" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="201" r="3.5" fill="#9FB5B2"/>
+<circle cx="492" cy="248" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="248" r="3.5" fill="#9FB5B2"/>
+<path d="M598 118L629 136V172L598 190L567 172V136Z" fill="#12312E" stroke="#2DD4BF" stroke-width="2.5"/><path d="M585 154H609M601 145L611 154L601 163" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="779" y="67" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 84l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="779" y="137" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 154l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="779" y="207" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 224l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="496" y="289" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">providers</text>
+<text x="598" y="214" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">gateway</text>
+<text x="694" y="124" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">queue</text>
+<text x="793" y="289" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">workers</text>
+<text x="694" y="258" text-anchor="middle" class="s" font-size="15" fill="#FB7185">duplicates</text>
+<text x="694" y="277" text-anchor="middle" class="s" font-size="15" fill="#FB7185">skipped</text>
+</svg>
