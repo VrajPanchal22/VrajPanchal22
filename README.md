@@ -4,32 +4,43 @@ I'm a full stack engineer with **4 years of experience** across the whole produc
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
+## What I can do for your team
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-features.svg" width="48" height="48" alt="" />
+      <h3>Build complete features</h3>
+      <p>I take a feature from the first design to a live release: the screen, the API, the database and the cloud setup. Your team doesn't need to hand it from person to person.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-production.svg" width="48" height="48" alt="" />
+      <h3>Solve problems in live systems</h3>
+      <p>I trace issues in production, fix the cause and write down the design, so the same problem is easier to handle next time.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-connect.svg" width="48" height="48" alt="" />
+      <h3>Connect your product to other services</h3>
+      <p>Payments, email, SMS and partner systems, built with automatic retries and clear error handling for the days when something goes wrong.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/icon-ai.svg" width="48" height="48" alt="" />
+      <h3>Put AI to practical use</h3>
+      <p>I build AI features that do a real job, like reviewing code, and that keep working when one AI provider goes down.</p>
+    </td>
+  </tr>
+</table>
+
 ## What I've delivered
 
 | The need | What I did | The result |
 | :-- | :-- | :-- |
-| **Handle&nbsp;heavy&nbsp;traffic** | Own a business-critical system connected to 5+ partner companies | Fast, dependable responses at nearly 200,000 records a day |
 | **Remove&nbsp;delays** | Replaced a scheduled job with real-time processing in .NET and PostgreSQL | Backlogs eliminated, with protection against duplicates |
 | **Dependable&nbsp;payments** | Moved payment integrations into a dedicated AWS service | Automatic retries, central error handling and secure settings |
 | **Less&nbsp;manual&nbsp;work** | Automated the handling of bounced emails on AWS | Less routine work done by hand |
 | **Consistent&nbsp;screens** | Built reusable Next.js and Angular modules | Shared across the lending platform and CRM portal |
-
-## Featured projects
-
-### [AI Code Review Assistant](https://github.com/VrajPanchal22/ai-code-review-assistant)
-
-Waiting for a code review slows teams down. This GitHub App reviews new code with AI and posts its feedback on GitHub, before a teammate picks it up. I designed and built the full product: the web dashboard, the API, the database and the AI service.
-
-<img src="./assets/review-flow.svg" width="100%" alt="Animated steps: new code is verified, queued, reviewed by AI for quality and tests, and feedback is posted on GitHub. If a review fails, it tries again. If Gemini fails, OpenRouter takes over, then Groq." />
-
-**Built with** Next.js, NestJS, TypeScript, Python, FastAPI, PostgreSQL, Redis and Docker
-
-### More projects
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| **[Gemini&nbsp;Chatbot](https://github.com/VrajPanchal22/gemini-chatbot)** | AI chat app with user accounts and saved conversations | Next.js, Express, PostgreSQL, Gemini API |
-| **[Contact&nbsp;Manager](https://github.com/VrajPanchal22/Contact-Management-App-with-Charts-and-Maps)** | Contact management with an interactive world map and charts on live data. [Try the demo](https://contact-management-app-with-charts-and-maps.vercel.app) | React, TypeScript, Leaflet, Chart.js |
 
 ## Skills
 
@@ -41,6 +52,14 @@ Waiting for a code review slows teams down. This GitHub App reviews new code wit
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch" height="44" alt="PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch" /><br>Also SQL Server, TypeORM and Entity Framework Core |
 | **Cloud&nbsp;and&nbsp;delivery** | <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git" height="44" alt="AWS, Docker, GitHub Actions, Git" /><br>AWS Lambda, S3, SES, SNS, Cognito, Secrets Manager and CloudWatch |
 | **Integrations** | Plaid, Twilio, CyberSource and Repay |
+
+## Featured project: [AI Code Review Assistant](https://github.com/VrajPanchal22/ai-code-review-assistant)
+
+Waiting for a code review slows teams down. This GitHub App reviews new code with AI and posts its feedback on GitHub, before a teammate picks it up. I designed and built the full product: the web dashboard, the API, the database and the AI service.
+
+<img src="./assets/review-flow.svg" width="100%" alt="Animated steps: new code is verified, queued, reviewed by AI for quality and tests, and feedback is posted on GitHub. If a review fails, it tries again. If Gemini fails, OpenRouter takes over, then Groq." />
+
+**Built with** Next.js, NestJS, TypeScript, Python, FastAPI, PostgreSQL, Redis and Docker
 
 ## Experience and education
 
