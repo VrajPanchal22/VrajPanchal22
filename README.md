@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products: fast web apps, reliable APIs and cloud systems that are ready to grow. Design, build, launch, improve. 4 years of taking features from idea to production. A map shows web apps, APIs and services, databases, integrations and AI tools running on AWS and Docker. Work delivered: real-time processing, a payment service, email automation and an AI code reviewer.">
+    <img src="./assets/hero-light.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products: fast web apps, reliable APIs and cloud systems that are ready to grow. Design, build, launch, improve. 4 years of taking features from idea to production. A map shows web apps, APIs and services, databases, integrations and AI tools running on AWS and Docker. Frontend: polished web apps. Backend: reliable APIs. Database: solid data design. Cloud: smooth delivery on AWS.">
   </picture>
 </p>
 
