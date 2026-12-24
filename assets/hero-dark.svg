@@ -1,10 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 516" role="img" aria-labelledby="t"><title id="t">Vraj Panchal, Full Stack Engineer. I build web products end to end, from screen to cloud.</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.k{animation:k 6s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}@keyframes w{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.w{animation:w 8s infinite}.w0{animation-delay:0s}.w1{animation-delay:2s}.w2{animation-delay:4s}.w3{animation-delay:6s}@keyframes d{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}.d{animation:d 1.6s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
-<text x="2" y="36" class="s" font-size="20"><tspan font-weight="600" fill="#F0F6FC">Vraj Panchal</tspan><tspan dx="10" fill="#3D444D">|</tspan><tspan dx="10" font-weight="700" fill="#2DD4BF">Full Stack Engineer</tspan></text>
-<text x="0" y="102" class="s " font-size="38" font-weight="800" fill="#F0F6FC" text-anchor="start">I build web products</text>
-<text x="0" y="147" class="s " font-size="38" font-weight="800" fill="#F0F6FC" text-anchor="start">end to end, from</text>
-<text x="0" y="192" class="s " font-size="38" font-weight="800" fill="#F0F6FC" text-anchor="start">screen to cloud.</text>
-<text x="2" y="236" class="s " font-size="17.5" font-weight="400" fill="#9DA7B3" text-anchor="start">4 years of building web apps, APIs, payment</text>
-<text x="2" y="261" class="s " font-size="17.5" font-weight="400" fill="#9DA7B3" text-anchor="start">integrations and AI tools.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 516" role="img" aria-labelledby="t"><title id="t">Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products.</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.k{animation:k 6s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}@keyframes v{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.v{animation:v 6s infinite}.v0{animation-delay:0.0s}.v1{animation-delay:1.5s}.v2{animation-delay:3.0s}.v3{animation-delay:4.5s}@keyframes w{0%,24%,100%{stroke:#3D444D}5%,16%{stroke:#2DD4BF}}.w{animation:w 8s infinite}.w0{animation-delay:0s}.w1{animation-delay:2s}.w2{animation-delay:4s}.w3{animation-delay:6s}@keyframes d{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}.d{animation:d 1.6s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<text x="0" y="46" class="s " font-size="42" font-weight="800" fill="#F0F6FC" text-anchor="start">Vraj Panchal</text>
+<text x="2" y="82" class="s " font-size="25" font-weight="700" fill="#2DD4BF" text-anchor="start">Full Stack Engineer</text>
+<text x="2" y="124" class="s " font-size="22.5" font-weight="600" fill="#F0F6FC" text-anchor="start">I turn ideas into complete, working</text>
+<text x="2" y="152" class="s " font-size="22.5" font-weight="600" fill="#F0F6FC" text-anchor="start">products: fast web apps, reliable</text>
+<text x="2" y="180" class="s " font-size="22.5" font-weight="600" fill="#F0F6FC" text-anchor="start">APIs and cloud systems that are</text>
+<text x="2" y="208" class="s " font-size="22.5" font-weight="600" fill="#F0F6FC" text-anchor="start">ready to grow.</text>
+<rect class="v v0" x="2" y="232" width="84" height="36" rx="18" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<text x="44" y="255" class="s " font-size="15.5" font-weight="700" fill="#F0F6FC" text-anchor="middle">Design</text>
+<path d="M90 250H99M95.5 246.500L99.5 250L95.5 253.500" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="v v1" x="104" y="232" width="84" height="36" rx="18" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<text x="146" y="255" class="s " font-size="15.5" font-weight="700" fill="#F0F6FC" text-anchor="middle">Build</text>
+<path d="M192 250H201M197.5 246.500L201.5 250L197.5 253.500" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="v v2" x="206" y="232" width="84" height="36" rx="18" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<text x="248" y="255" class="s " font-size="15.5" font-weight="700" fill="#F0F6FC" text-anchor="middle">Launch</text>
+<path d="M294 250H303M299.5 246.500L303.5 250L299.5 253.500" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="v v3" x="308" y="232" width="84" height="36" rx="18" fill="#151B23" stroke="#3D444D" stroke-width="1.5"/>
+<text x="350" y="255" class="s " font-size="15.5" font-weight="700" fill="#F0F6FC" text-anchor="middle">Improve</text>
+<text x="2" y="296" class="s " font-size="16.5" font-weight="400" fill="#9DA7B3" text-anchor="start">4 years of taking features from idea to production</text>
 <rect x="440" y="14" width="408" height="288" rx="16" fill="none" stroke="#9DA7B3" stroke-opacity=".6" stroke-width="1.500" stroke-dasharray="6 6"/><rect x="462" y="2" width="184" height="24" fill="#0D1117"/>
 <g transform="translate(470 3) scale(0.72)" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24H23A6 6 0 0 0 24 12A9 9 0 0 0 7 11A6.500 6.500 0 0 0 8 24Z"/></g>
 <text x="499" y="20" class="s " font-size="15.5" font-weight="600" fill="#F0F6FC" text-anchor="start">Cloud: AWS, Docker</text>
