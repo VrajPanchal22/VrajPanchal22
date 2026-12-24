@@ -1,6 +1,6 @@
-<img src="./assets/hero.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I build web products end to end: the screens people use, the systems behind them and the cloud they run on. 4 years of experience, 9+ services built, about 200,000 records processed a day. Web apps, APIs, databases, cloud, payments and AI tools." />
+<img src="./assets/hero.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products: fast web apps, reliable APIs and cloud systems that are ready to grow. Design, build, launch, improve. 4 years of experience across web apps, APIs, databases, cloud, integrations and AI tools." />
 
-I'm a full stack engineer with **4 years of experience** taking features from idea to production. At **Thrivos**, I work across a fintech lending platform: **web apps** in Next.js and Angular, **APIs and services** in NestJS and .NET, and the **databases and AWS cloud services** they depend on.
+I'm a full stack engineer with **4 years of experience** across the whole product: **web apps** in React, Next.js and Angular, **APIs and services** in NestJS and .NET, and the **databases and AWS cloud services** they run on. I currently build fintech products at **Thrivos**, and I build AI tools in my own time.
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
@@ -8,7 +8,7 @@ I like owning a problem from start to finish: designing the solution, building i
 
 | The need | What I did | The result |
 | :-- | :-- | :-- |
-| **Handle&nbsp;heavy&nbsp;traffic** | Own the system that receives customer enquiries from 5+ partner companies | Nearly 200,000 records a day, under a 10-second time limit |
+| **Handle&nbsp;heavy&nbsp;traffic** | Own a business-critical system connected to 5+ partner companies | Fast, dependable responses at nearly 200,000 records a day |
 | **Remove&nbsp;delays** | Replaced a scheduled job with real-time processing in .NET and PostgreSQL | Backlogs eliminated, with protection against duplicates |
 | **Dependable&nbsp;payments** | Moved payment integrations into a dedicated AWS service | Automatic retries, central error handling and secure settings |
 | **Less&nbsp;manual&nbsp;work** | Automated the handling of bounced emails on AWS | Less routine work done by hand |
