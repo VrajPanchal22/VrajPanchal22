@@ -1,49 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 316" role="img" aria-labelledby="t d">
-<title id="t">Vraj Panchal, Full Stack Engineer at Thrivos</title>
-<desc id="d">Name, role and key figures beside a working queue. Leads from five providers pass through a gateway into a queue, workers process them in parallel, and duplicates are skipped.</desc>
-<style>.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes c{0%,55%{opacity:1}56%,100%{opacity:0}}.cur{animation:c 1.2s infinite}@keyframes q{0%,100%{fill:#17403C}50%{fill:#23766D}}.q{animation:q 1.8s infinite}.q1{animation-delay:.3s}.q2{animation-delay:.6s}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 352" role="img" aria-labelledby="t d">
+<title id="t">Vraj Panchal, Full Stack Engineer</title>
+<desc id="d">I build web products end to end. Four years of experience, 9+ services built, about 200,000 records processed a day. Skills: web apps, APIs, databases, cloud, payments and AI tools.</desc>
+<style>.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,22%,100%{stroke:#2A4745;fill:#12292A}5%,14%{stroke:#2DD4BF;fill:#17403C}}.k{animation:k 7.2s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}.k5{animation-delay:6.0s}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1517"/><stop offset="1" stop-color="#102825"/></linearGradient></defs>
-<rect x="1" y="1" width="848" height="314" rx="14" fill="url(#bg)" stroke="#2A4745"/>
-<text x="40" y="60" class="m" font-size="17" fill="#9FB5B2"><tspan fill="#2DD4BF" font-weight="700">LISTEN</tspan> leads;</text><rect class="cur" x="177" y="45" width="9" height="19" fill="#2DD4BF"/>
-<text x="38" y="112" class="s" font-size="45" font-weight="700" fill="#F1F7F6">Vraj Panchal</text>
-<text x="40" y="148" class="s" font-size="23" font-weight="600" fill="#2DD4BF">Full Stack Engineer at Thrivos</text>
-<text x="40" y="180" class="s" font-size="17.5" fill="#9FB5B2">Event-driven services that keep up with the load</text>
-<path d="M40 206H415" stroke="#2A4745"/>
-<text x="40" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">~200K</text><text x="40" y="276" class="s" font-size="16" fill="#9FB5B2">leads a day</text>
-<text x="182" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">10 s</text><text x="182" y="276" class="s" font-size="16" fill="#9FB5B2">SLA</text>
-<text x="290" y="250" class="m" font-size="29" font-weight="700" fill="#F1F7F6">9+</text><text x="290" y="276" class="s" font-size="16" fill="#9FB5B2">microservices</text>
-<path d="M492 60C547 60 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M492 107C547 107 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M492 154C547 154 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M492 201C547 201 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M492 248C547 248 533 154 598 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M738 154C768 154 760 84 796 84" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M738 154C768 154 760 154 796 154" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M738 154C768 154 760 224 796 224" fill="none" stroke="#2A4745" stroke-width="2"/>
-<path d="M598 154H738" stroke="#2A4745" stroke-width="2"/>
-<path d="M696 170V236" stroke="#FB7185" stroke-width="2" stroke-dasharray="3 5" opacity=".7"/>
-<rect class="q q0" x="660" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
-<rect class="q q1" x="684" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
-<rect class="q q2" x="708" y="138" width="20" height="32" rx="4" fill="#17403C" stroke="#2DD4BF" stroke-opacity=".7"/>
-<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-0s" repeatCount="indefinite" path="M492 60C547 60 533 154 598 154L738 154C768 154 760 84 796 84"/></circle>
-<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-0.9s" repeatCount="indefinite" path="M492 201C547 201 533 154 598 154L738 154C768 154 760 154 796 154"/></circle>
-<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-1.8s" repeatCount="indefinite" path="M492 107C547 107 533 154 598 154L738 154C768 154 760 224 796 224"/></circle>
-<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-2.7s" repeatCount="indefinite" path="M492 248C547 248 533 154 598 154L738 154C768 154 760 84 796 84"/></circle>
-<circle class="dot" r="5" fill="#2DD4BF"><animateMotion dur="4.5s" begin="-3.6s" repeatCount="indefinite" path="M492 154C547 154 533 154 598 154L738 154C768 154 760 154 796 154"/></circle>
-<circle class="dot" r="5" fill="#FB7185"><animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite" path="M492 248C547 248 533 154 598 154H696V236"/><animate attributeName="opacity" dur="4.5s" begin="-2.2s" repeatCount="indefinite" values="1;1;0" keyTimes="0;.88;1"/></circle>
-<circle cx="492" cy="60" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="60" r="3.5" fill="#9FB5B2"/>
-<circle cx="492" cy="107" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="107" r="3.5" fill="#9FB5B2"/>
-<circle cx="492" cy="154" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="154" r="3.5" fill="#9FB5B2"/>
-<circle cx="492" cy="201" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="201" r="3.5" fill="#9FB5B2"/>
-<circle cx="492" cy="248" r="11" fill="#0F2422" stroke="#9FB5B2" stroke-width="2"/><circle cx="492" cy="248" r="3.5" fill="#9FB5B2"/>
-<path d="M598 118L629 136V172L598 190L567 172V136Z" fill="#12312E" stroke="#2DD4BF" stroke-width="2.5"/><path d="M585 154H609M601 145L611 154L601 163" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="779" y="67" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 84l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="779" y="137" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 154l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="779" y="207" width="34" height="34" rx="8" fill="#12312E" stroke="#2DD4BF" stroke-width="2"/><path d="M789 224l5 5l9 -10" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="496" y="289" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">providers</text>
-<text x="598" y="214" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">gateway</text>
-<text x="694" y="124" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">queue</text>
-<text x="793" y="289" text-anchor="middle" class="s" font-size="15" fill="#9FB5B2">workers</text>
-<text x="694" y="258" text-anchor="middle" class="s" font-size="15" fill="#FB7185">duplicates</text>
-<text x="694" y="277" text-anchor="middle" class="s" font-size="15" fill="#FB7185">skipped</text>
+<rect x="1" y="1" width="848" height="350" rx="14" fill="url(#bg)" stroke="#2A4745"/>
+<text x="40" y="58" class="s" font-size="18" fill="#9FB5B2">Hi, I&#8217;m</text>
+<text x="38" y="106" class="s" font-size="46" font-weight="700" fill="#F1F7F6">Vraj Panchal</text>
+<text x="40" y="142" class="s" font-size="25" font-weight="600" fill="#2DD4BF">Full Stack Engineer</text>
+<text x="40" y="178" class="s" font-size="17" fill="#9FB5B2">I build web products end to end: the screens</text>
+<text x="40" y="202" class="s" font-size="17" fill="#9FB5B2">people use, the systems behind them and</text>
+<text x="40" y="226" class="s" font-size="17" fill="#9FB5B2">the cloud they run on.</text>
+<path d="M40 250H392" stroke="#2A4745"/>
+<text x="40" y="289" class="s" font-size="27" font-weight="700" fill="#F1F7F6">4 years</text><text x="40" y="313" class="s" font-size="15" fill="#9FB5B2">experience</text>
+<text x="168" y="289" class="s" font-size="27" font-weight="700" fill="#F1F7F6">9+</text><text x="168" y="313" class="s" font-size="15" fill="#9FB5B2">services built</text>
+<text x="290" y="289" class="s" font-size="27" font-weight="700" fill="#F1F7F6">~200K</text><text x="290" y="313" class="s" font-size="15" fill="#9FB5B2">records a day</text>
+<rect class="k k0" x="424" y="32" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(440 46)"><rect x="1" y="3" width="28" height="23" rx="4" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 10H29M7 16H16M7 21H12" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="482" y="68" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">Web apps</text><text x="440" y="102" class="s" font-size="14.5" fill="#9FB5B2">React, Next.js, Angular</text>
+<rect class="k k1" x="632" y="32" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(648 46)"><path d="M9 6L1 15L9 24M21 6L29 15L21 24M17.5 3L12.5 27" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="690" y="68" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">APIs</text><text x="648" y="102" class="s" font-size="14.5" fill="#9FB5B2">NestJS, .NET, Node.js</text>
+<rect class="k k2" x="424" y="132" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(440 146)"><ellipse cx="15" cy="6" rx="11" ry="4" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 6V24C4 29.300 26 29.300 26 24V6M4 15C4 20.300 26 20.300 26 15" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="482" y="168" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">Databases</text><text x="440" y="202" class="s" font-size="14.5" fill="#9FB5B2">PostgreSQL, SQL Server</text>
+<rect class="k k3" x="632" y="132" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(648 146)"><path d="M8 24H23A6 6 0 0 0 24 12A9 9 0 0 0 7 11A6.500 6.500 0 0 0 8 24Z" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="690" y="168" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">Cloud</text><text x="648" y="202" class="s" font-size="14.5" fill="#9FB5B2">AWS, Docker</text>
+<rect class="k k4" x="424" y="232" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(440 246)"><rect x="1" y="5" width="28" height="20" rx="4" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 12H29M6 19H12" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="482" y="268" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">Payments</text><text x="440" y="302" class="s" font-size="14.5" fill="#9FB5B2">CyberSource, Repay, Plaid</text>
+<rect class="k k5" x="632" y="232" width="196" height="88" rx="12" fill="#12292A" stroke="#2A4745" stroke-width="2"/><g transform="translate(648 246)"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28" fill="none" stroke="#2DD4BF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="690" y="268" class="s" font-size="16.5" font-weight="700" fill="#F1F7F6">AI tools</text><text x="648" y="302" class="s" font-size="14.5" fill="#9FB5B2">Python, FastAPI, LLMs</text>
 </svg>
