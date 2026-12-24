@@ -1,8 +1,8 @@
 <img src="./assets/hero.svg" width="100%" alt="Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products: fast web apps, reliable APIs and cloud systems that are ready to grow. Design, build, launch, improve. 4 years of experience across web apps, APIs, databases, cloud, integrations and AI tools." />
 
-I'm a full stack engineer with **4 years of experience** across the whole product: **web apps** in React, Next.js and Angular, **APIs and services** in NestJS and .NET, and the **databases and AWS cloud services** they run on. I currently build fintech products at **Thrivos**, and I build AI tools in my own time.
+I'm a full stack engineer with **4 years of experience** across the whole product: **web apps** in React, Next.js and Angular, **APIs and services** in NestJS and .NET, and the **databases and AWS cloud services** they run on. I currently build fintech products at **Thrivos**.
 
-I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
+I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it. I pair solid engineering fundamentals with AI-assisted workflows, which helps me learn faster and deliver sooner.
 
 ## What I can do for your team
 
@@ -53,9 +53,25 @@ I like owning a problem from start to finish: designing the solution, building i
 | **Cloud&nbsp;and&nbsp;delivery** | <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git" height="44" alt="AWS, Docker, GitHub Actions, Git" /><br>AWS Lambda, S3, SES, SNS, Cognito, Secrets Manager and CloudWatch |
 | **Integrations** | Plaid, Twilio, CyberSource and Repay |
 
+## AI-Augmented Development
+
+I use AI to move faster on work I understand. It takes on repetitive tasks and speeds up research, while I make the engineering decisions and answer for the result.
+
+| Stage | Where AI speeds me up | What I own |
+| :-- | :-- | :-- |
+| **Plan** | Exploring options and getting through unfamiliar documentation | Requirements, architecture and trade-offs |
+| **Build** | Repetitive code, refactoring and first drafts | The logic, and every line I choose to keep |
+| **Debug** | Narrowing down likely causes | Confirming the real cause and the right fix |
+| **Release** | Drafting tests and documentation | Review, testing, security and performance |
+
+- **In my development workflow:** Cursor, Claude Code and Kiro
+- **Inside the products I build:** Gemini, OpenRouter and Groq APIs
+
 ## Featured project: [AI Code Review Assistant](https://github.com/VrajPanchal22/ai-code-review-assistant)
 
 Waiting for a code review slows teams down. This GitHub App reviews new code with AI and posts its feedback on GitHub, before a teammate picks it up. I designed and built the full product: the web dashboard, the API, the database and the AI service.
+
+It uses existing AI models through their APIs. My work is the engineering that makes them dependable: writing the prompts, turning replies into structured comments, removing duplicates and switching providers when one fails.
 
 <img src="./assets/review-flow.svg" width="100%" alt="Animated steps: new code is verified, queued, reviewed by AI for quality and tests, and feedback is posted on GitHub. If a review fails, it tries again. If Gemini fails, OpenRouter takes over, then Groq." />
 
