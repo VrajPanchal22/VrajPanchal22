@@ -22,12 +22,14 @@ I combine strong engineering fundamentals with **AI-augmented development**, so 
 
 ## What I've delivered
 
-| The need | What I did | The result |
+| Strength | What I've done | Why it matters |
 | :-- | :-- | :-- |
-| **Remove&nbsp;delays** | Replaced a scheduled job with real-time processing in .NET and PostgreSQL | Backlogs eliminated, with protection against duplicates |
-| **Dependable&nbsp;payments** | Moved payment integrations into a dedicated AWS service | Automatic retries, central error handling and secure settings |
-| **Less&nbsp;manual&nbsp;work** | Automated the handling of bounced emails on AWS | Less routine work done by hand |
-| **Consistent&nbsp;screens** | Built reusable Next.js and Angular modules | Shared across the lending platform and CRM portal |
+| **Consistent&nbsp;web&nbsp;apps** | Built reusable screens and components in Next.js and Angular | New pages come together faster and look the same across products |
+| **Scalable&nbsp;services** | Built and maintained microservices and REST APIs in NestJS and .NET | Each part of a product can grow and change on its own |
+| **Faster&nbsp;systems** | Moved scheduled work to real-time, event-driven processing | Work gets handled as it arrives instead of piling up |
+| **Dependable&nbsp;integrations** | Connected products to outside services, with retries and central error handling | Products cope better when another service has a problem |
+| **Smart&nbsp;automation** | Turned repetitive manual steps into automated AWS workflows | Teams spend less time on routine work |
+| **Healthy&nbsp;live&nbsp;systems** | Traced production issues and documented technical designs | Systems are easier to support, maintain and build on |
 
 ## Skills
 
