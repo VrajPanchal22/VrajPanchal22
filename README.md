@@ -9,7 +9,7 @@ I'm a full stack engineer with **4 years of experience** across the whole produc
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
-**See my work for yourself.** On my portfolio website you can use a working payments demo with its own API and PostgreSQL database, follow each request through the code, then break it on purpose and watch it recover.
+**See my work for yourself.** On my portfolio website you can use [a working payments demo](https://vrajpanchal22.github.io/#lab) with its own API and PostgreSQL database, follow each request through the code, then break it on purpose and watch it recover.
 
 <a href="https://vrajpanchal22.github.io"><img src="./assets/button-portfolio.svg" height="44" alt="Visit my portfolio" /></a>
 
@@ -61,6 +61,8 @@ It uses existing AI models through their APIs. My work is the engineering that m
 </p>
 
 **Built with** Next.js, NestJS, TypeScript, Python, FastAPI, PostgreSQL, Redis and Docker
+
+**[Read the case study](https://vrajpanchal22.github.io/projects/ai-code-review-assistant/)** for the design decisions, how it handles failures and its known limits.
 
 ## Experience and education
 
