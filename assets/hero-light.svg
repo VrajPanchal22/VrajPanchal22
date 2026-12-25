@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 516" role="img" aria-labelledby="t"><title id="t">Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products.</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,24%,100%{stroke:#D1D9E0}5%,16%{stroke:#0F766E}}.k{animation:k 6s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}@keyframes v{0%,24%,100%{stroke:#D1D9E0}5%,16%{stroke:#0F766E}}.v{animation:v 6s infinite}.v0{animation-delay:0.0s}.v1{animation-delay:1.5s}.v2{animation-delay:3.0s}.v3{animation-delay:4.5s}@keyframes w{0%,24%,100%{stroke:#D1D9E0}5%,16%{stroke:#0F766E}}.w{animation:w 8s infinite}.w0{animation-delay:0s}.w1{animation-delay:2s}.w2{animation-delay:4s}.w3{animation-delay:6s}@keyframes d{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}.d{animation:d 1.6s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 304" role="img" aria-labelledby="t"><title id="t">Vraj Panchal, Full Stack Engineer. I turn ideas into complete, working products.</title><style>.s{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif}@keyframes k{0%,24%,100%{stroke:#D1D9E0}5%,16%{stroke:#0F766E}}.k{animation:k 6s infinite}.k0{animation-delay:0.0s}.k1{animation-delay:1.2s}.k2{animation-delay:2.4s}.k3{animation-delay:3.6s}.k4{animation-delay:4.8s}@keyframes v{0%,24%,100%{stroke:#D1D9E0}5%,16%{stroke:#0F766E}}.v{animation:v 6s infinite}.v0{animation-delay:0.0s}.v1{animation-delay:1.5s}.v2{animation-delay:3.0s}.v3{animation-delay:4.5s}@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<g transform="translate(0 14)">
 <text x="0" y="46" class="s " font-size="42" font-weight="800" fill="#1F2328" text-anchor="start">Vraj Panchal</text>
 <text x="2" y="82" class="s " font-size="25" font-weight="700" fill="#0F766E" text-anchor="start">Full Stack Engineer</text>
 <text x="2" y="124" class="s " font-size="22.5" font-weight="600" fill="#1F2328" text-anchor="start">I turn ideas into complete, working</text>
@@ -16,7 +17,7 @@
 <path d="M294 250H303M299.5 246.500L303.5 250L299.5 253.500" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect class="v v3" x="308" y="232" width="84" height="36" rx="18" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <text x="350" y="255" class="s " font-size="15.5" font-weight="700" fill="#1F2328" text-anchor="middle">Improve</text>
-<text x="2" y="296" class="s " font-size="16.5" font-weight="400" fill="#59636E" text-anchor="start">4 years of taking features from idea to production</text>
+</g>
 <rect x="440" y="14" width="408" height="288" rx="16" fill="none" stroke="#59636E" stroke-opacity=".6" stroke-width="1.500" stroke-dasharray="6 6"/><rect x="462" y="2" width="274" height="24" fill="#FFFFFF"/>
 <g transform="translate(470 3) scale(0.72)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24H23A6 6 0 0 0 24 12A9 9 0 0 0 7 11A6.500 6.500 0 0 0 8 24Z"/></g>
 <text x="499" y="20" class="s " font-size="15.5" font-weight="600" fill="#1F2328" text-anchor="start">Cloud: AWS, Docker, Terraform</text>
@@ -29,15 +30,15 @@
 <circle class="dot" r="4.500" fill="#0F766E"><animateMotion dur="3.6s" begin="-2.4s" repeatCount="indefinite" path="M646 104V203H772V214"/></circle>
 <rect class="k k0" x="462" y="38" width="368" height="66" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <g transform="translate(482 56) scale(1)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="28" height="23" rx="4"/><path d="M1 10H29M7 16H16M7 21H12"/></g>
-<text x="530" y="67" class="s " font-size="18" font-weight="700" fill="#1F2328" text-anchor="start">Web apps</text>
+<text x="530" y="67" class="s " font-size="18" font-weight="700" fill="#1F2328" text-anchor="start">Frontend</text>
 <text x="530" y="89" class="s " font-size="15.5" font-weight="400" fill="#59636E" text-anchor="start">React, Next.js, Angular</text>
 <rect class="k k1" x="462" y="126" width="368" height="66" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <g transform="translate(482 144) scale(1)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6L1 15L9 24M21 6L29 15L21 24M17.500 3L12.500 27"/></g>
-<text x="530" y="155" class="s " font-size="18" font-weight="700" fill="#1F2328" text-anchor="start">APIs and services</text>
+<text x="530" y="155" class="s " font-size="18" font-weight="700" fill="#1F2328" text-anchor="start">Backend</text>
 <text x="530" y="177" class="s " font-size="15.5" font-weight="400" fill="#59636E" text-anchor="start">NestJS, .NET, Node.js</text>
 <rect class="k k2" x="462" y="214" width="116" height="76" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <g transform="translate(509 220) scale(0.72)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15" cy="6" rx="11" ry="4"/><path d="M4 6V24C4 29.300 26 29.300 26 24V6M4 15C4 20.300 26 20.300 26 15"/></g>
-<text x="520" y="259" class="s " font-size="15.5" font-weight="700" fill="#1F2328" text-anchor="middle">Databases</text>
+<text x="520" y="259" class="s " font-size="15.5" font-weight="700" fill="#1F2328" text-anchor="middle">Database</text>
 <text x="520" y="279" class="s " font-size="14" font-weight="400" fill="#59636E" text-anchor="middle">PostgreSQL</text>
 <rect class="k k3" x="588" y="214" width="116" height="76" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <g transform="translate(635 220) scale(0.72)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4.500"/><circle cx="24" cy="6" r="4.500"/><circle cx="24" cy="24" r="4.500"/><path d="M10 13L20 8M10 17L20 22"/></g>
@@ -47,26 +48,4 @@
 <g transform="translate(761 220) scale(0.72)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L16 12L25 15L16 18L13 27L10 18L1 15L10 12ZM25 2V8M22 5H28"/></g>
 <text x="772" y="259" class="s " font-size="15.5" font-weight="700" fill="#1F2328" text-anchor="middle">AI tools</text>
 <text x="772" y="279" class="s " font-size="14" font-weight="400" fill="#59636E" text-anchor="middle">LLM features</text>
-<rect class="w w0" x="2" y="324" width="202" height="116" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
-<text x="18" y="349" class="s " font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">FRONTEND</text>
-<text x="18" y="374" class="s " font-size="17" font-weight="700" fill="#1F2328" text-anchor="start">Polished web apps</text>
-<text x="18" y="400" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">Responsive, reusable</text>
-<text x="18" y="421" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">screens, easy to use</text>
-<rect class="w w1" x="216.7" y="324" width="202" height="116" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
-<text x="232.7" y="349" class="s " font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">BACKEND</text>
-<text x="232.7" y="374" class="s " font-size="17" font-weight="700" fill="#1F2328" text-anchor="start">Reliable APIs</text>
-<text x="232.7" y="400" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">Well-structured services</text>
-<text x="232.7" y="421" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">that are ready to scale</text>
-<rect class="w w2" x="431.4" y="324" width="202" height="116" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
-<text x="447.4" y="349" class="s " font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">DATABASE</text>
-<text x="447.4" y="374" class="s " font-size="17" font-weight="700" fill="#1F2328" text-anchor="start">Solid data design</text>
-<text x="447.4" y="400" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">Fast queries and data</text>
-<text x="447.4" y="421" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">your team can trust</text>
-<rect class="w w3" x="646.1" y="324" width="202" height="116" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
-<text x="662.1" y="349" class="s " font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">CLOUD</text>
-<text x="662.1" y="374" class="s " font-size="17" font-weight="700" fill="#1F2328" text-anchor="start">Smooth delivery</text>
-<text x="662.1" y="400" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">Deployed, monitored and</text>
-<text x="662.1" y="421" class="s " font-size="15" font-weight="400" fill="#59636E" text-anchor="start">kept healthy on AWS</text>
-<text x="425" y="474" class="s " font-size="17" font-weight="600" fill="#0F766E" text-anchor="middle">See what I can do for your team</text>
-<path class="d" d="M415 486L425 496L435 486" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
