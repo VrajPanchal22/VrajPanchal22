@@ -9,6 +9,10 @@ I'm a full stack engineer with **4 years of experience** across the whole produc
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
+**See my work for yourself.** On my portfolio website you can name an app and watch it get built, then use it. Hiring? Paste your job description to see which skills match.
+
+<a href="https://vrajpanchal22.github.io"><img src="./assets/button-portfolio.svg" height="44" alt="Visit my portfolio" /></a>
+
 ## What I can do for your team
 
 I combine strong engineering fundamentals with **AI-augmented development**, so I learn faster, deliver sooner and still answer for the quality of every release.
@@ -68,4 +72,4 @@ It uses existing AI models through their APIs. My work is the engineering that m
 
 I'm interested in full stack engineering roles, remote or based in India. If you need someone who can build a feature from the screen to the database and get it running in the cloud, I'd like to hear about it.
 
-<a href="https://www.linkedin.com/in/vrajpanchal22/"><img src="./assets/button-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
+<a href="https://vrajpanchal22.github.io"><img src="./assets/button-portfolio.svg" height="44" alt="Visit my portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vrajpanchal22/"><img src="./assets/button-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
