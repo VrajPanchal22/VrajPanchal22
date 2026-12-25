@@ -9,7 +9,7 @@ I'm a full stack engineer with **4 years of experience** across the whole produc
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
-**See my work for yourself.** On my portfolio website you can name an app and watch it get built, then use it. Hiring? Paste your job description to see which skills match.
+**See my work for yourself.** On my portfolio website you can use a working payments demo with its own API and PostgreSQL database, follow each request through the code, then break it on purpose and watch it recover.
 
 <a href="https://vrajpanchal22.github.io"><img src="./assets/button-portfolio.svg" height="44" alt="Visit my portfolio" /></a>
 
