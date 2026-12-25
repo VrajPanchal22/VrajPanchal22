@@ -17,9 +17,9 @@
 <rect class="v v3" x="308" y="232" width="84" height="36" rx="18" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <text x="350" y="255" class="s " font-size="15.5" font-weight="700" fill="#1F2328" text-anchor="middle">Improve</text>
 <text x="2" y="296" class="s " font-size="16.5" font-weight="400" fill="#59636E" text-anchor="start">4 years of taking features from idea to production</text>
-<rect x="440" y="14" width="408" height="288" rx="16" fill="none" stroke="#59636E" stroke-opacity=".6" stroke-width="1.500" stroke-dasharray="6 6"/><rect x="462" y="2" width="184" height="24" fill="#FFFFFF"/>
+<rect x="440" y="14" width="408" height="288" rx="16" fill="none" stroke="#59636E" stroke-opacity=".6" stroke-width="1.500" stroke-dasharray="6 6"/><rect x="462" y="2" width="274" height="24" fill="#FFFFFF"/>
 <g transform="translate(470 3) scale(0.72)" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24H23A6 6 0 0 0 24 12A9 9 0 0 0 7 11A6.500 6.500 0 0 0 8 24Z"/></g>
-<text x="499" y="20" class="s " font-size="15.5" font-weight="600" fill="#1F2328" text-anchor="start">Cloud: AWS, Docker</text>
+<text x="499" y="20" class="s " font-size="15.5" font-weight="600" fill="#1F2328" text-anchor="start">Cloud: AWS, Docker, Terraform</text>
 <path d="M646 104V126" fill="none" stroke="#59636E" stroke-opacity=".7" stroke-width="2"/>
 <path d="M646 192V203H520V214" fill="none" stroke="#59636E" stroke-opacity=".7" stroke-width="2"/>
 <path d="M646 192V214" fill="none" stroke="#59636E" stroke-opacity=".7" stroke-width="2"/>
