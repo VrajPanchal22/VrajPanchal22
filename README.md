@@ -28,10 +28,10 @@ I combine strong engineering fundamentals with **AI-augmented development**, so 
 
 | Strength | What I've done | Why it matters |
 | :-- | :-- | :-- |
-| **Consistent&nbsp;web&nbsp;apps** | Built reusable screens and components in Next.js and Angular | New pages come together faster and look the same across products |
+| **Clear&nbsp;web&nbsp;apps** | Built customer pages in React and Next.js, and staff screens in Angular | Customers see clear steps and error messages, and staff can review their documents |
 | **Scalable&nbsp;services** | Built and maintained microservices and REST APIs in NestJS and .NET | Each part of a product can grow and change on its own |
-| **Faster&nbsp;systems** | Moved scheduled work to real-time, event-driven processing | Work gets handled as it arrives instead of piling up |
-| **Dependable&nbsp;integrations** | Connected products to outside services, with retries and central error handling | Products cope better when another service has a problem |
+| **Faster&nbsp;systems** | Replaced a slow scheduled job with a queue and a worker | Work starts soon after it is added instead of piling up |
+| **Dependable&nbsp;integrations** | Connected products to outside services, with a time limit and a safe fallback when one doesn't answer | Products cope better when another service has a problem |
 | **Smart&nbsp;automation** | Automated repeat work with background workers and scheduled jobs | Teams spend less time on routine work |
 | **Healthy&nbsp;live&nbsp;systems** | Traced production issues and documented technical designs | Systems are easier to support, maintain and build on |
 
