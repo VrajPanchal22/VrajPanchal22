@@ -9,11 +9,11 @@ I'm a full stack engineer with **4 years of experience** across the whole produc
 
 I like owning a problem from start to finish: designing the solution, building it, and keeping it healthy once real customers rely on it.
 
-**See my work for yourself.** On my portfolio website you can use [a working payments demo](https://vrajpanchal22.github.io/#lab) with its own API and PostgreSQL database, follow each request through the code, then break it on purpose and watch it recover.
+**See my work for yourself.** On my portfolio website you can see [the projects I built](https://vrajpanchal22.github.io/#projects), layer by layer, and follow one code review from the first webhook to the posted feedback.
 
 <a href="https://vrajpanchal22.github.io"><img src="./assets/button-portfolio.svg" height="44" alt="Visit my portfolio" /></a>
 
-## What I can do for your team
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-team-dark.svg"><img src="./assets/heading-team-light.svg" height="30" alt="What I can do for your team"></picture>
 
 I combine strong engineering fundamentals with **AI-augmented development**, so I learn faster, deliver sooner and still answer for the quality of every release.
 
@@ -24,7 +24,7 @@ I combine strong engineering fundamentals with **AI-augmented development**, so 
   </picture>
 </p>
 
-## What I've delivered
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-delivered-dark.svg"><img src="./assets/heading-delivered-light.svg" height="30" alt="What I've delivered"></picture>
 
 | Strength | What I've done | Why it matters |
 | :-- | :-- | :-- |
@@ -35,7 +35,7 @@ I combine strong engineering fundamentals with **AI-augmented development**, so 
 | **Smart&nbsp;automation** | Automated repeat work with background workers and scheduled jobs | Teams spend less time on routine work |
 | **Healthy&nbsp;live&nbsp;systems** | Traced production issues and documented technical designs | Systems are easier to support, maintain and build on |
 
-## Skills
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-skills-dark.svg"><img src="./assets/heading-skills-light.svg" height="30" alt="Skills"></picture>
 
 | Area | Tools |
 | :-- | :-- |
@@ -47,7 +47,7 @@ I combine strong engineering fundamentals with **AI-augmented development**, so 
 | **Testing** | <img src="https://skillicons.dev/icons?i=jest" width="42" height="42" alt="Jest" title="Jest" /><br>Also load testing |
 | **Integrations** | Payments, bank account linking, SMS and identity checks |
 
-## Featured project: [AI Code Review Assistant](https://github.com/VrajPanchal22/ai-code-review-assistant)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-featured-dark.svg"><img src="./assets/heading-featured-light.svg" height="30" alt="Featured project:"></picture> <a href="https://github.com/VrajPanchal22/ai-code-review-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-review-dark.svg"><img src="./assets/heading-review-light.svg" height="30" alt="AI Code Review Assistant"></picture></a>
 
 Waiting for a code review slows teams down. This GitHub App reviews new code with AI and posts its feedback on GitHub, before a teammate picks it up. I designed and built the full product: the web dashboard, the API, the database and the AI service.
 
@@ -64,13 +64,13 @@ It uses existing AI models through their APIs. My work is the engineering that m
 
 **[Read the case study](https://vrajpanchal22.github.io/projects/ai-code-review-assistant/)** for the design decisions, how it handles failures and its known limits.
 
-## Experience and education
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-experience-dark.svg"><img src="./assets/heading-experience-light.svg" height="30" alt="Experience and education"></picture>
 
 - **Full Stack Engineer, Thrivos** · May 2023 to present
 - **Software Developer Intern, Cloudmate Technologies** · Dec 2022 to Apr 2023
 - **B.Tech in Computer Science and Engineering, Parul Institute of Engineering and Technology** · 2019 to 2023 · CGPA 8.04/10
 
-## Let's talk
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-talk-dark.svg"><img src="./assets/heading-talk-light.svg" height="30" alt="Let's talk"></picture>
 
 I'm interested in full stack engineering roles, remote or based in India. If you need someone who can build a feature from the screen to the database and get it running in the cloud, I'd like to hear about it.
 
